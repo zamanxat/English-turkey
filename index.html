@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turkey – Premium Experience</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+html{scroll-snap-type:y mandatory;}
+body{
+font-family:'Inter',sans-serif;
+color:#fff;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+overflow-x:hidden;
+}
+
+/* animated background */
+.bg{
+position:fixed;
+width:700px;height:700px;
+border-radius:50%;
+filter:blur(160px);
+opacity:0.35;
+z-index:-1;
+animation:float 25s infinite alternate ease-in-out;
+}
+.bg1{background:#ff512f;top:-200px;left:-200px;}
+.bg2{background:#24c6dc;bottom:-200px;right:-200px;}
+
+@keyframes float{
+0%{transform:translate(0,0);}
+100%{transform:translate(120px,80px);}
+}
+
+section{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:0 8%;
+scroll-snap-align:center;
+}
+
+.card{
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.2);
+border-radius:30px;
+padding:60px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+box-shadow:0 30px 80px rgba(0,0,0,0.4);
+max-width:1200px;width:100%;
+transition:0.6s ease;
+}
+
+.card:hover{transform:scale(1.02);}
+
+.card img{
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:25px;
+box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+h1{
+font-family:'Playfair Display';
+font-size:80px;
+}
+
+h2{
+font-family:'Playfair Display';
+font-size:42px;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+color:#eee;
+}
+
+.icon{
+font-size:40px;
+margin-bottom:20px;
+color:#f9d423;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.fade{
+opacity:0;
+transform:translateY(60px);
+transition:1s ease;
+}
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:900px){
+.card{grid-template-columns:1fr;padding:30px;}
+h1{font-size:50px;}
+}
+</style>
+</head>
+<body>
+
+<div class="bg bg1"></div>
+<div class="bg bg2"></div>
+
+<!-- HERO -->
+<section style="display: flex; flex-direction:column; justify-content: space-between; align-items: center;"  class="hero">
+<p></p>
+<div class="one">
+    <h1>Turkey</h1>
+    <p>Discover the Beauty & Culture</p>
+</div>
+<p style="margin-bottom: 30px; font-family:'Inter',sans-serif; font-size:18px; color: #bfbfbf; font-weight: 1000;">Appazov Adilet ・ IT3 DS-2501</p>
+</section>
+
+<!-- Geography -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-globe"></i></div>
+<h2>Geography</h2>
+<p>
+Turkey connects Europe and Asia.
+It has mountains, seas, forests and beautiful coastlines.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1200">
+</div>
+</section>
+
+<!-- Cappadocia -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-hot-air-balloon"></i></div>
+<h2>Cappadocia</h2>
+<p>
+Cappadocia is famous for hot air balloons and unique rock formations.
+It looks magical at sunrise.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200">
+</div>
+</section>
+
+<!-- Hagia Sophia -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-landmark"></i></div>
+<h2>Hagia Sophia</h2>
+<p>
+One of the most famous historical buildings in the world.
+It shows the rich history of Istanbul.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1601760561441-16420502c7e0?auto=format&fit=crop&w=1200">
+</div>
+</section>
+
+<!-- Antalya -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+<h2>Antalya Beaches</h2>
+<p>
+Antalya has beautiful beaches and clear blue sea.
+It is very popular for summer holidays.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1200">
+</div>
+</section>
+
+<!-- Food -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-utensils"></i></div>
+<h2>Turkish Food</h2>
+<p>
+Kebab, baklava and Turkish tea are very popular.
+Turkish cuisine is rich and delicious.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200">
+</div>
+</section>
+
+<!-- Bazaar -->
+<section>
+<div class="card fade">
+<div>
+<div class="icon"><i class="fa-solid fa-shop"></i></div>
+<h2>Grand Bazaar</h2>
+<p>
+One of the oldest and largest markets in the world.
+You can buy spices, carpets and souvenirs.
+</p>
+</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Istanbul-Grand_Bazaar_Sebah.jpg">
+</div>
+</section>
+
+
+<section class="conclusion hero">
+<h1>Conclusion</h1>
+<p>Turkey offers a unique blend of natural beauty, rich history, and vibrant culture. From the stunning landscapes of Cappadocia to the historic wonders of Istanbul, and the relaxing beaches of Antalya, there is something for everyone to explore and enjoy.</p>
+</section>
+
+<!-- Closing -->
+<section class="hero">
+<!-- <br><br><br><br><br><br><br><br><br><br><br><br><br><br> -->
+<h1>Thank You</h1>
+<p>For your attention</p>
+<!-- <br><br><br><br><br><br><br><br><br><br><br><br> -->
+<p style="font-size: 1.4em; color: #b4b4b4;">Experience Turkey</p>
+</section>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+fades.forEach(el=>{
+if(el.getBoundingClientRect().top<window.innerHeight-100){
+el.classList.add('show');
+}
+});
+});
+</script>
+
+<script>
+let sections = document.querySelectorAll('section');
+let current = 0;
+
+function scrollToSection(index){
+    sections[index].scrollIntoView({behavior: 'smooth'});
+    current = index;
+}
+
+window.addEventListener('keydown', e=>{
+    if(e.key === 'ArrowDown'){
+        if(current < sections.length-1){
+            scrollToSection(current+1);
+        }
+    }
+    if(e.key === 'ArrowUp'){
+        if(current > 0){
+            scrollToSection(current-1);
+        }
+    }
+});
+</script>
+
+
+</body>
+</html>
